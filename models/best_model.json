@@ -1,0 +1,5 @@
+{
+    "best_model": "Logistic Regression",
+    "filename": "logistic_regression.joblib",
+    "selection_metric": "Macro F1-score"
+}

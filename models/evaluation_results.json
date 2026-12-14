@@ -1,0 +1,88 @@
+{
+    "Naive Bayes": {
+        "confusion_matrix": [
+            [
+                583,
+                986
+            ],
+            [
+                53,
+                8378
+            ]
+        ],
+        "classification_report": {
+            "Negative": {
+                "precision": 0.9166666666666666,
+                "recall": 0.3715742511153601,
+                "f1-score": 0.5287981859410431,
+                "support": 1569.0
+            },
+            "Positive": {
+                "precision": 0.8947031183255019,
+                "recall": 0.9937136757205551,
+                "f1-score": 0.9416128125878056,
+                "support": 8431.0
+            },
+            "accuracy": 0.8961,
+            "macro avg": {
+                "precision": 0.9056848924960843,
+                "recall": 0.6826439634179576,
+                "f1-score": 0.7352054992644244,
+                "support": 10000.0
+            },
+            "weighted avg": {
+                "precision": 0.8981491990602306,
+                "recall": 0.8961,
+                "f1-score": 0.8768421976669286,
+                "support": 10000.0
+            }
+        },
+        "labels": [
+            "Negative",
+            "Positive"
+        ]
+    },
+    "Logistic Regression": {
+        "confusion_matrix": [
+            [
+                1328,
+                241
+            ],
+            [
+                684,
+                7747
+            ]
+        ],
+        "classification_report": {
+            "Negative": {
+                "precision": 0.6600397614314115,
+                "recall": 0.8463989802421925,
+                "f1-score": 0.7416922647305222,
+                "support": 1569.0
+            },
+            "Positive": {
+                "precision": 0.9698297446169254,
+                "recall": 0.9188708338275412,
+                "f1-score": 0.9436628296485778,
+                "support": 8431.0
+            },
+            "accuracy": 0.9075,
+            "macro avg": {
+                "precision": 0.8149347530241684,
+                "recall": 0.8826349070348669,
+                "f1-score": 0.84267754718955,
+                "support": 10000.0
+            },
+            "weighted avg": {
+                "precision": 0.9212236962551182,
+                "recall": 0.9075,
+                "f1-score": 0.911973648012935,
+                "support": 10000.0
+            }
+        },
+        "labels": [
+            "Negative",
+            "Positive"
+        ]
+    }
+}

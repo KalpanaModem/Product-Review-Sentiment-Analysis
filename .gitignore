@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+data/*.csv
+data/*.xlsx
+models/*.joblib
+models/*.pkl
+*.db
+.DS_Store
